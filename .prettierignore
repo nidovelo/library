@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Astro
+.astro/
+dist/
+
+# Build and cache
+.cache/
+.turbo/
+.vercel/
+.netlify/
+coverage/
+
+# Lockfiles
+pnpm-lock.yaml
+
+# Generated files
+*.min.js
+*.min.css
+
+# External assets
+public/assets/motion/
+public/assets/moments/
+
+# Operating system
+.DS_Store

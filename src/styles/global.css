@@ -1,1 +1,217 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Wallet tokens from the Nidovelo design system. */
+:root {
+  --wallet-ink: oklch(0.21348 0.041014 268.209);
+  --wallet-muted: oklch(0.418069 0.040532 260.829);
+  --wallet-action: oklch(0.365157 0.110802 264.447);
+  --wallet-pressed: oklch(0.289217 0.079227 262.864);
+  --wallet-signal: oklch(0.770741 0.136727 33.392);
+  --wallet-selection: oklch(0.947647 0.024832 273.503);
+  --wallet-paper: oklch(1 0 0);
+  --wallet-surface: oklch(0.970053 0.007001 268.548);
+  --wallet-line: oklch(0.896959 0.015971 266.27);
+  --wallet-success: oklch(0.411812 0.0851 164.903);
+  --wallet-pending: oklch(0.42383 0.0953 64.722);
+  --wallet-danger: oklch(0.436708 0.149528 18.394);
+  --wallet-positive-bg: oklch(0.957107 0.026308 172.883);
+  --wallet-pending-bg: oklch(0.961967 0.039621 84.582);
+  --wallet-danger-bg: oklch(0.950595 0.02561 5.652);
+  --wallet-disabled: oklch(0.945669 0.012848 266.698);
+  --wallet-border: oklch(0.598252 0.041232 263.462);
+  --wallet-on-signal: oklch(0.21348 0.041014 268.209);
+  --wallet-header: oklch(0.365157 0.110802 264.447);
+  --wallet-on-header: oklch(1 0 0);
+
+  --wallet-font: var(--figtree, Figtree), sans-serif;
+  --wallet-mono: 'IBM Plex Mono', monospace;
+
+  --wallet-space-4: 4px;
+  --wallet-space-8: 8px;
+  --wallet-space-12: 12px;
+  --wallet-space-16: 16px;
+  --wallet-space-20: 20px;
+  --wallet-space-24: 24px;
+  --wallet-space-32: 32px;
+  --wallet-space-40: 40px;
+  --wallet-space-48: 48px;
+  --wallet-space-64: 64px;
+
+  --wallet-radius-8: 8px;
+  --wallet-radius-14: 14px;
+  --wallet-radius-20: 20px;
+  --wallet-radius-24: 24px;
+  --wallet-radius-999: 999px;
+
+  --wallet-size-13: 13px;
+  --wallet-size-14: 14px;
+  --wallet-size-15: 15px;
+  --wallet-size-16: 16px;
+  --wallet-size-18: 18px;
+  --wallet-size-24: 24px;
+  --wallet-size-32: 32px;
+  --wallet-size-46: 46px;
+
+  --wallet-icon-16: 16px;
+  --wallet-icon-20: 20px;
+  --wallet-icon-24: 24px;
+  --wallet-icon-28: 28px;
+
+  --wallet-height-44: 44px;
+  --wallet-height-52: 52px;
+  --wallet-height-54: 54px;
+  --wallet-height-94: 94px;
+
+  --spacing: 0.25rem;
+  --radius: var(--wallet-radius-20);
+  --tracking-normal: 0em;
+}
+
+.dark {
+  --wallet-ink: oklch(1 0 0);
+  --wallet-muted: oklch(0.842047 0.03223 267.93);
+  --wallet-action: oklch(0.830176 0.084309 262.357);
+  --wallet-pressed: oklch(0.909185 0.043798 261.17);
+  --wallet-signal: oklch(0.770741 0.136727 33.392);
+  --wallet-selection: oklch(0.324962 0.056588 260.635);
+  --wallet-paper: oklch(0.21348 0.041014 268.209);
+  --wallet-surface: oklch(0.267122 0.045482 265.549);
+  --wallet-line: oklch(0.392921 0.046384 261.764);
+  --wallet-success: oklch(0.870113 0.10246 164.555);
+  --wallet-pending: oklch(0.907483 0.101135 85.457);
+  --wallet-danger: oklch(0.845376 0.087032 9.265);
+  --wallet-positive-bg: oklch(0.312678 0.048953 173.931);
+  --wallet-pending-bg: oklch(0.323034 0.053593 73.456);
+  --wallet-danger-bg: oklch(0.301484 0.066915 4.351);
+  --wallet-disabled: oklch(0.324691 0.048584 261.579);
+  --wallet-border: oklch(0.685112 0.046246 259.162);
+  --wallet-on-signal: oklch(0.21348 0.041014 268.209);
+  --wallet-header: oklch(0.21348 0.041014 268.209);
+  --wallet-on-header: oklch(1 0 0);
+}
+
+/* Compatibility aliases for existing semantic utilities. */
+:root,
+.dark {
+  --background: var(--wallet-paper);
+  --foreground: var(--wallet-ink);
+  --card: var(--wallet-surface);
+  --card-foreground: var(--wallet-ink);
+  --popover: var(--wallet-surface);
+  --popover-foreground: var(--wallet-ink);
+  --primary: var(--wallet-signal);
+  --primary-foreground: var(--wallet-on-signal);
+  --secondary: var(--wallet-selection);
+  --secondary-foreground: var(--wallet-action);
+  --muted: var(--wallet-surface);
+  --muted-foreground: var(--wallet-muted);
+  --accent: var(--wallet-selection);
+  --accent-foreground: var(--wallet-action);
+  --destructive: var(--wallet-danger);
+  --destructive-foreground: var(--wallet-danger-bg);
+  --border: var(--wallet-line);
+  --input: var(--wallet-border);
+  --ring: var(--wallet-action);
+  --chart-1: var(--wallet-action);
+  --chart-2: var(--wallet-signal);
+  --chart-3: var(--wallet-success);
+  --chart-4: var(--wallet-pending);
+  --chart-5: var(--wallet-danger);
+  --sidebar: var(--wallet-surface);
+  --sidebar-foreground: var(--wallet-ink);
+  --sidebar-primary: var(--wallet-action);
+  --sidebar-primary-foreground: var(--wallet-paper);
+  --sidebar-accent: var(--wallet-selection);
+  --sidebar-accent-foreground: var(--wallet-action);
+  --sidebar-border: var(--wallet-line);
+  --sidebar-ring: var(--wallet-action);
+}
+
+/* No elevation scale is specified in the design. */
+@theme inline {
+  --color-wallet-ink: var(--wallet-ink);
+  --color-wallet-muted: var(--wallet-muted);
+  --color-muted: var(--muted);
+  --color-wallet-action: var(--wallet-action);
+  --color-wallet-pressed: var(--wallet-pressed);
+  --color-wallet-signal: var(--wallet-signal);
+  --color-signal: var(--wallet-signal);
+  --color-wallet-selection: var(--wallet-selection);
+  --color-wallet-paper: var(--wallet-paper);
+  --color-wallet-surface: var(--wallet-surface);
+  --color-wallet-line: var(--wallet-line);
+  --color-wallet-success: var(--wallet-success);
+  --color-wallet-pending: var(--wallet-pending);
+  --color-wallet-danger: var(--wallet-danger);
+  --color-wallet-positive-bg: var(--wallet-positive-bg);
+  --color-wallet-pending-bg: var(--wallet-pending-bg);
+  --color-wallet-danger-bg: var(--wallet-danger-bg);
+  --color-wallet-disabled: var(--wallet-disabled);
+  --color-wallet-border: var(--wallet-border);
+  --color-border: var(--border);
+  --color-wallet-on-signal: var(--wallet-on-signal);
+  --color-wallet-header: var(--wallet-header);
+  --color-wallet-on-header: var(--wallet-on-header);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-sans: var(--wallet-font);
+  --font-mono: var(--wallet-mono);
+  --spacing-wallet-4: var(--wallet-space-4);
+  --spacing-wallet-8: var(--wallet-space-8);
+  --spacing-wallet-12: var(--wallet-space-12);
+  --spacing-wallet-16: var(--wallet-space-16);
+  --spacing-wallet-20: var(--wallet-space-20);
+  --spacing-wallet-24: var(--wallet-space-24);
+  --spacing-wallet-32: var(--wallet-space-32);
+  --spacing-wallet-40: var(--wallet-space-40);
+  --spacing-wallet-48: var(--wallet-space-48);
+  --spacing-wallet-64: var(--wallet-space-64);
+  --radius-wallet-8: var(--wallet-radius-8);
+  --radius-wallet-14: var(--wallet-radius-14);
+  --radius-wallet-20: var(--wallet-radius-20);
+  --radius-wallet-24: var(--wallet-radius-24);
+  --radius-wallet-999: var(--wallet-radius-999);
+
+  --radius-sm: var(--wallet-radius-8);
+  --radius-md: var(--wallet-radius-14);
+  --radius-lg: var(--wallet-radius-20);
+  --radius-xl: var(--wallet-radius-24);
+  --shadow-2xs: none;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-xl: none;
+  --shadow-2xl: none;
+}

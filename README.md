@@ -27,11 +27,11 @@ pnpm exec astro dev stop
 
 ## Commands
 
-| Command | Description |
-| --- | --- |
-| `pnpm build` | Build the production site in `dist/`. |
-| `pnpm preview` | Preview the production build locally. |
-| `pnpm astro -- --help` | Show Astro CLI help. |
+| Command                | Description                           |
+| ---------------------- | ------------------------------------- |
+| `pnpm build`           | Build the production site in `dist/`. |
+| `pnpm preview`         | Preview the production build locally. |
+| `pnpm astro -- --help` | Show Astro CLI help.                  |
 
 ## Project structure
 
