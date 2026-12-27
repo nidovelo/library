@@ -1,0 +1,36 @@
+---
+import type { ComponentProps } from 'astro/types';
+import { Icon } from 'astro-icon/components';
+
+type IconName = ComponentProps<typeof Icon>['name'];
+
+interface Props {
+  href: string;
+  icon: IconName;
+
+  active?: boolean;
+  badge?: number;
+}
+
+const { href, icon, active = false, badge } = Astro.props;
+---
+
+<a
+  href={href}
+  aria-current={active ? 'page' : undefined}
+  class:list={[
+    'flex gap-3.5 px-3.5 py-2.25 rounded-wallet-12 items-center hover:bg-wallet-selection hover:text-wallet-pressed focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-wallet-action',
+    active ? 'font-bold bg-wallet-selection text-wallet-action' : 'font-medium text-wallet-ink',
+  ]}
+>
+  <Icon
+    name={icon}
+    aria-hidden="true"
+    class:list={['size-5', active ? 'text-wallet-action' : 'text-library-nav-icon']}
+  />
+  <p class="flex-1">
+    <slot />
+  </p>
+
+  {badge !== undefined && <p class="text-sm text-library-nav-icon font-semibold">{badge}</p>}
+</a>

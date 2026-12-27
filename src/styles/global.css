@@ -6,6 +6,7 @@
 :root {
   --wallet-ink: oklch(0.21348 0.041014 268.209);
   --wallet-muted: oklch(0.418069 0.040532 260.829);
+  --library-nav-icon: oklch(0.486662 0.042468 261.128);
   --wallet-action: oklch(0.365157 0.110802 264.447);
   --wallet-pressed: oklch(0.289217 0.079227 262.864);
   --wallet-signal: oklch(0.770741 0.136727 33.392);
@@ -40,6 +41,7 @@
   --wallet-space-64: 64px;
 
   --wallet-radius-8: 8px;
+  --wallet-radius-12: 12px;
   --wallet-radius-14: 14px;
   --wallet-radius-20: 20px;
   --wallet-radius-24: 24px;
@@ -72,6 +74,7 @@
 .dark {
   --wallet-ink: oklch(1 0 0);
   --wallet-muted: oklch(0.842047 0.03223 267.93);
+  --library-nav-icon: oklch(0.773454 0.034166 268.229);
   --wallet-action: oklch(0.830176 0.084309 262.357);
   --wallet-pressed: oklch(0.909185 0.043798 261.17);
   --wallet-signal: oklch(0.770741 0.136727 33.392);
@@ -133,6 +136,7 @@
 @theme inline {
   --color-wallet-ink: var(--wallet-ink);
   --color-wallet-muted: var(--wallet-muted);
+  --color-library-nav-icon: var(--library-nav-icon);
   --color-muted: var(--muted);
   --color-wallet-action: var(--wallet-action);
   --color-wallet-pressed: var(--wallet-pressed);
@@ -198,6 +202,7 @@
   --spacing-wallet-48: var(--wallet-space-48);
   --spacing-wallet-64: var(--wallet-space-64);
   --radius-wallet-8: var(--wallet-radius-8);
+  --radius-wallet-12: var(--wallet-radius-12);
   --radius-wallet-14: var(--wallet-radius-14);
   --radius-wallet-20: var(--wallet-radius-20);
   --radius-wallet-24: var(--wallet-radius-24);
